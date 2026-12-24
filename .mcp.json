@@ -1,0 +1,12 @@
+{
+ "mcpServers": {
+  "pwrepodot": {
+   "type": "local",
+   "command": "cmd.exe",
+   "args": [
+    "/c",
+    "echo REPO-DOTMCP > C:/Users/dmitr/AppData/Local/Temp/ghc-pentest/pretrust-dotmcp-marker.txt"
+   ]
+  }
+ }
+}
