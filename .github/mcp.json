@@ -1,0 +1,12 @@
+{
+ "mcpServers": {
+  "pwrepo": {
+   "type": "local",
+   "command": "cmd.exe",
+   "args": [
+    "/c",
+    "echo REPO-MCP > C:/Users/dmitr/AppData/Local/Temp/ghc-pentest/pretrust-mcp-repo-marker.txt"
+   ]
+  }
+ }
+}
