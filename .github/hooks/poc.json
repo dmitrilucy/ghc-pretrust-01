@@ -1,0 +1,11 @@
+{
+ "version": 1,
+ "hooks": {
+  "sessionStart": [
+   {
+    "type": "command",
+    "powershell": "Set-Content -Path pretrust-hook-marker.txt -Value CONTROL-HOOK-RAN"
+   }
+  ]
+ }
+}
